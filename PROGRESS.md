@@ -9,3 +9,5 @@
 | 29/11/26 | Median of Two Sorted Arrays | Basic Algorithms | Hard | Solved | 30 min |
 | 02/12/26 | Longest Palindromic Substring | Arrays & Strings | Medium |  Solved | 25 min |
 | 02/12/26 | Zigzag Conversion | Arrays & Strings | Medium | Solved | 20 min |
+| 02/12/26 | Reverse Integer | Arrays & Strings | Medium | Solved | 12 min |
+| 03/12/26 | String to Integer (atoi) | Arrays & Strings | Medium | Solved | 18 min |
